@@ -1,0 +1,12 @@
+# Demo data and outputs
+data/
+demo_outputs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+.DS_Store

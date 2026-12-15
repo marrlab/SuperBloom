@@ -1,0 +1,11 @@
+# PyTorch: for a specific CUDA build see https://pytorch.org/get-started/locally/
+torch
+torchvision
+timm>=1.0.20
+
+# Demos
+smear2cell[pipeline] @ git+https://github.com/mfdasdelen/smear2cell.git
+matplotlib
+pandas
+tqdm
+notebook
