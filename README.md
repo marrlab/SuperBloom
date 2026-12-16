@@ -12,19 +12,7 @@ cell counting, retrieval or patient-level diagnosis, without fine-tuning.
 
 ## Abstract
 
-Assessing cell types, their frequencies, and morphological properties in blood and bone marrow
-smears is central to hematologic diagnostics. Recent advances in image analysis, particularly
-self-supervised learning, enable the development of powerful image representations that can be
-applied off the shelf without further fine-tuning. Here, we introduce SuperBloom, a foundation
-model trained on over 7.9 million images of peripheral blood and bone marrow cells and refined in
-a semi-supervised manner using 1.3 million labeled images across 18 cell types. To enhance the
-recognition of rare cells and increase dataset diversity, we generated 1.2 million additional
-high-quality synthetic white blood cell images with a diffusion model. We evaluated SuperBloom
-across 22 downstream tasks, 17 cell-level and 5 patient-level tasks, spanning peripheral blood,
-bone marrow, and body fluid cytology. SuperBloom demonstrates superior data efficiency,
-generalizability, interpretability, and robustness compared with existing models. Importantly,
-SuperBloom enables clinically relevant applications such as automated unsupervised cell counting,
-rare class retrieval, and disease classification on unseen datasets.
+Assessing cell types, their frequencies, and morphological properties in blood and bone marrow smears is central to hematologic diagnostics. Recent advances in image analysis, particularly self-supervised learning, enable the development of powerful image representations that can be applied off the shelf without further fine-tuning. Here, we introduce SuperBloom, a foundation model pretrained on over 9 million cell images, comprising 7.9 million real peripheral blood and bone marrow cell images and 1.2 million synthetic white blood cell images generated using a diffusion model to enhance rare-cell recognition and morphological diversity. SuperBloom was further refined in a semi-supervised manner using a subset of 1.7 million labeled images across 17 cell types. We evaluated SuperBloom across 22 downstream tasks, 17 cell-level and 5 patient-level tasks, spanning peripheral blood, bone marrow, and body fluid cytology. SuperBloom demonstrates superior data efficiency, generalizability, interpretability, and robustness compared with existing models. Importantly, SuperBloom enables clinically relevant applications such as automated unsupervised cell counting, rare class retrieval, and disease classification on unseen datasets.
 
 <p align="center">
   <img src="assets/Figure1_overview.jpg" alt="SuperBloom overview" width="900" />
